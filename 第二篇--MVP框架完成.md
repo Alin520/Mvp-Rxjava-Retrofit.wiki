@@ -1,4 +1,4 @@
-[CSDN地址](http://blog.csdn.net/hailin123123/article/details/78643330)
+[点击我进入CSDN，查看更多](http://blog.csdn.net/hailin123123/article/details/78643330)
 
 # 一、框架的优点：
 
@@ -179,6 +179,6 @@ TestPresenter中需用重写getDataFromNet（）方法，因为在这里考虑�
 
 
 
-[CSDN地址](http://blog.csdn.net/hailin123123/article/details/78643330)
+[点击我进入CSDN，查看更多](http://blog.csdn.net/hailin123123/article/details/78643330)
 
 如果有不明白的或者发现有问题的，请联系我。我的邮箱是：649605126@qq.com
