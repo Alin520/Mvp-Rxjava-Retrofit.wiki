@@ -19,8 +19,8 @@
 ![这里写图片描述](http://img.blog.csdn.net/20171127111325021?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvaGFpbGluMTIzMTIz/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)<br>
 
 这三种是市面上常见的三种应用的架构，我会在后面的会在demo中实现的。我对之前我所了解、接触、运用到的技术，会在后面的博客中都提到。大概会分七个篇幅来阐述。分别是：<br>
- ###    一、开题篇。
-###     二、![mvp框架搭建。](https://github.com/Alin520/Mvp-Rxjava-Retrofit/wiki/%E7%AC%AC%E4%BA%8C%E7%AF%87--MVP%E6%A1%86%E6%9E%B6%E5%AE%8C%E6%88%90)
+ ###    [一、开题篇。]（https://github.com/Alin520/Mvp-Rxjava-Retrofit/wiki/%E7%AC%AC%E4%B8%80%E7%AF%87--%E5%BC%80%E9%A2%98%E7%AF%87-mvp-rxjava-retrofit%E6%9E%B6%E6%9E%84/_edit）
+###     [二、mvp框架搭建。](https://github.com/Alin520/Mvp-Rxjava-Retrofit/wiki/%E7%AC%AC%E4%BA%8C%E7%AF%87--MVP%E6%A1%86%E6%9E%B6%E5%AE%8C%E6%88%90)
 ###     三、常用的框架搭建（如上三种常见的框架）
 ###     四、普通网络请求的封装。
 ###     五、rxjava+retrofit网络请求的封装。
